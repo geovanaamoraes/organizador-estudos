@@ -1,0 +1,11 @@
+{
+  "name": "geovana/organizador-estudos",
+  "description": "App CLI para organizar estudos",
+  "require": {},
+  "require-dev": {
+    "phpunit/phpunit": "^10"
+  },
+  "scripts": {
+    "test": "phpunit tests"
+  }
+}
